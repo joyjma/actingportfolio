@@ -5,12 +5,44 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Stupid F***ing Bird - Joy Ma</title>
     <link rel="stylesheet" href="gallery-styles.css">
+    <style>
+        .video-strip {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 1rem 2rem;
+            text-align: center;
+            border-bottom: 1px solid #e5e5e5;
+        }
+        
+        .video-strip a {
+            color: white;
+            text-decoration: none;
+            font-size: 1.1rem;
+            font-weight: 500;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            transition: opacity 0.3s;
+        }
+        
+        .video-strip a:hover {
+            opacity: 0.8;
+        }
+        
+        .video-strip a::before {
+            content: '▶';
+            font-size: 0.9rem;
+        }
+    </style>
 </head>
 <body>
     <header>
         <a href="index.html" class="back-link">← Back to Portfolio</a>
         <h1>Stupid F***ing Bird</h1>
     </header>
+
+    <div class="video-strip">
+        <a href="https://www.dropbox.com/scl/fi/gv66lryunyuemhsixsvmv/stupid-fucking-proshot.mp4?rlkey=3g6e1og7o6kep7f86frz1h49f&e=1&dl=0" target="_blank">Watch Full Performance Video</a>
+    </div>
 
     <div class="container">
         <div class="gallery-grid">
